@@ -110,7 +110,7 @@ def parse_xlsx_futu(file_path: str, sheet_name: str = '证券-交易流水') -> 
     return records
 
 
-def parse_all_yearly_files(directory_path: str = 'example', pattern: str = '*_年度账单_*.xlsx') -> List[TransactionRecord]:
+def parse_all_yearly_files(directory_path: str = 'data', pattern: str = '*_年度账单_*.xlsx') -> List[TransactionRecord]:
     """
     解析目录中所有的年度交易文件，返回完整的交易序列。
 
